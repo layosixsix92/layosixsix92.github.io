@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+<polygon points="167.3,25.0 249.3,72.4 167.3,119.7 85.2,72.4" fill="#fdba74" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="249.3,119.7 167.3,167.1 167.3,119.7 249.3,72.4" fill="#ea580c" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="85.2,119.7 167.3,167.1 167.3,119.7 85.2,72.4" fill="#fb923c" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="242.5,117.4 223.3,128.4 223.3,113.3 242.5,102.2" fill="#7c2d12" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="242.5,97.8 223.3,108.8 223.3,93.7 242.5,82.6" fill="#7c2d12" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="217.9,131.6 198.7,142.6 198.7,127.5 217.9,116.4" fill="#7c2d12" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="217.9,112.0 198.7,123.1 198.7,107.9 217.9,96.8" fill="#7c2d12" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="193.2,145.8 174.1,156.8 174.1,141.7 193.2,130.6" fill="#7c2d12" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="193.2,126.2 174.1,137.3 174.1,122.1 193.2,111.1" fill="#7c2d12" stroke="#9a3412" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M85.2 119.7L71.5 127.6M167.3 167.1L153.6 175.0" stroke="#94a3b8" stroke-width=".8"/>
+<path d="M71.5 127.6L153.6 175.0" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="71.5" cy="127.6" r="2.2" fill="#2563eb"/><circle cx="153.6" cy="175.0" r="2.2" fill="#2563eb"/>
+<text x="104.6" y="167.3" text-anchor="middle" fill="#1e3a8a">L</text>
+<path d="M249.3 119.7L263.0 127.6M167.3 167.1L180.9 175.0" stroke="#94a3b8" stroke-width=".8"/>
+<path d="M263.0 127.6L180.9 175.0" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="263.0" cy="127.6" r="2.2" fill="#2563eb"/><circle cx="180.9" cy="175.0" r="2.2" fill="#2563eb"/>
+<text x="230.0" y="167.3" text-anchor="middle" fill="#1e3a8a">A</text>
+<path d="M249.3 119.7L268.5 119.7M249.3 72.4L268.5 72.4" stroke="#94a3b8" stroke-width=".8"/>
+<path d="M268.5 119.7L268.5 72.4" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="268.5" cy="119.7" r="2.2" fill="#2563eb"/><circle cx="268.5" cy="72.4" r="2.2" fill="#2563eb"/>
+<text x="278.5" y="100.1" text-anchor="middle" fill="#1e3a8a">H</text>
+</svg>

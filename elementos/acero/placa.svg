@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="100" cy="186" rx="76" ry="9" fill="#0f172a" opacity=".10"/>
+<polygon points="40,170 150,170 168,160 58,160" fill="#e2e8f0" stroke="#94a3b8"/>
+<g stroke="#334155" stroke-width="4.6"><path d="M52 24V172M148 24V172"/></g>
+<g stroke="#94a3b8" stroke-width="3.2"><path d="M52 24V172M148 24V172"/></g>
+<g stroke="#334155" stroke-width="3.6"><path d="M62 24V172M72 24V172M138 24V172M128 24V172"/></g>
+<g stroke="#94a3b8" stroke-width="2.4"><path d="M62 24V172M72 24V172M138 24V172M128 24V172"/></g>
+<g stroke="#64748b" stroke-width="2.4"><path d="M86 30V168M100 30V168M114 30V168"/></g>
+<g stroke="#64748b" stroke-width="2.2"><path d="M46 44H154M46 66H154M46 88H154M46 110H154M46 132H154M46 154H154"/></g>
+<g stroke="#b45309" stroke-width="2.2"><path d="M48 34h28v4h-28zM48 52h28M48 76h28M48 100h28M48 124h28M48 148h28M124 34h28M124 52h28M124 76h28M124 100h28M124 124h28M124 148h28"/></g>
+</svg>

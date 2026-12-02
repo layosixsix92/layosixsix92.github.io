@@ -1,0 +1,669 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="100.0" cy="186" rx="70" ry="9" fill="#0f172a" opacity=".10"/>
+<polyline points="54.1,24.8 54.1,16.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="54.1,24.8 54.1,16.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="54.1,24.8 54.1,16.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="61.5,29.1 54.1,24.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="61.5,29.1 54.1,24.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="61.5,29.1 54.1,24.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="46.7,29.1 46.7,20.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="46.7,29.1 46.7,20.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="46.7,29.1 46.7,20.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="64.8,25.0 57.6,29.1" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="64.8,25.0 57.6,29.1" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="64.8,25.0 57.6,29.1" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="68.4,33.1 60.9,28.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="68.4,33.1 60.9,28.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="68.4,33.1 60.9,28.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="54.1,33.4 46.7,29.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="54.1,33.4 46.7,29.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="54.1,33.4 46.7,29.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="39.4,33.3 39.4,24.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="39.4,33.3 39.4,24.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="39.4,33.3 39.4,24.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="58.5,28.7 50.5,33.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="58.5,28.7 50.5,33.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="58.5,28.7 50.5,33.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="75.3,37.1 67.8,32.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="75.3,37.1 67.8,32.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="75.3,37.1 67.8,32.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="61.0,37.4 53.6,33.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="61.0,37.4 53.6,33.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="61.0,37.4 53.6,33.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="46.8,37.6 39.4,33.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="46.8,37.6 39.4,33.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="46.8,37.6 39.4,33.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="75.5,31.2 68.3,35.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="75.5,31.2 68.3,35.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="75.5,31.2 68.3,35.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="51.3,32.8 43.3,37.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="51.3,32.8 43.3,37.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="51.3,32.8 43.3,37.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="32.0,37.6 32.0,28.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="32.0,37.6 32.0,28.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="32.0,37.6 32.0,28.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="81.6,40.8 74.7,36.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="81.6,40.8 74.7,36.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="81.6,40.8 74.7,36.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="67.9,41.3 60.5,37.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="67.9,41.3 60.5,37.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="67.9,41.3 60.5,37.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="53.7,41.6 46.2,37.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="53.7,41.6 46.2,37.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="53.7,41.6 46.2,37.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="69.2,34.8 61.2,39.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="69.2,34.8 61.2,39.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="69.2,34.8 61.2,39.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="39.4,41.9 32.0,37.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="39.4,41.9 32.0,37.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="39.4,41.9 32.0,37.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="44.2,36.9 36.2,41.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="44.2,36.9 36.2,41.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="44.2,36.9 36.2,41.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="24.7,41.8 24.7,33.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="24.7,41.8 24.7,33.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="24.7,41.8 24.7,33.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="88.6,50.6 81.6,40.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="88.6,50.6 81.6,40.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="88.6,50.6 81.6,40.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="87.7,40.8 80.6,45.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="87.7,40.8 80.6,45.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="87.7,40.8 80.6,45.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="74.3,45.0 67.4,41.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="74.3,45.0 67.4,41.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="74.3,45.0 67.4,41.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="60.6,45.6 53.1,41.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="60.6,45.6 53.1,41.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="60.6,45.6 53.1,41.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="46.3,45.9 38.9,41.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="46.3,45.9 38.9,41.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="46.3,45.9 38.9,41.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="62.1,39.0 54.1,43.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="62.1,39.0 54.1,43.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="62.1,39.0 54.1,43.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="32.1,46.1 24.7,41.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="32.1,46.1 24.7,41.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="32.1,46.1 24.7,41.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="37.0,41.0 29.0,45.7" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="37.0,41.0 29.0,45.7" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="37.0,41.0 29.0,45.7" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="94.1,58.3 87.1,48.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="94.1,58.3 87.1,48.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="94.1,58.3 87.1,48.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="17.3,46.1 17.3,37.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="17.3,46.1 17.3,37.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="17.3,46.1 17.3,37.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="81.5,44.5 73.5,49.1" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="81.5,44.5 73.5,49.1" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="81.5,44.5 73.5,49.1" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="81.3,54.9 74.3,45.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="81.3,54.9 74.3,45.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="81.3,54.9 74.3,45.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="66.9,49.2 60.0,45.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="66.9,49.2 60.0,45.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="66.9,49.2 60.0,45.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="53.2,49.8 45.8,45.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="53.2,49.8 45.8,45.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="53.2,49.8 45.8,45.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="96.6,53.2 89.4,57.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="96.6,53.2 89.4,57.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="96.6,53.2 89.4,57.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="54.9,43.1 46.9,47.7" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="54.9,43.1 46.9,47.7" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="54.9,43.1 46.9,47.7" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="39.0,50.1 31.5,45.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="39.0,50.1 31.5,45.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="39.0,50.1 31.5,45.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="24.7,50.4 17.3,46.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="24.7,50.4 17.3,46.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="24.7,50.4 17.3,46.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="99.6,66.0 92.6,56.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="99.6,66.0 92.6,56.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="99.6,66.0 92.6,56.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="29.9,45.2 21.9,49.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="29.9,45.2 21.9,49.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="29.9,45.2 21.9,49.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="86.7,62.6 79.7,52.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="86.7,62.6 79.7,52.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="86.7,62.6 79.7,52.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="74.3,48.6 66.3,53.2" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="74.3,48.6 66.3,53.2" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="74.3,48.6 66.3,53.2" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="73.9,59.1 66.9,49.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="73.9,59.1 66.9,49.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="73.9,59.1 66.9,49.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="59.6,53.5 52.7,49.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="59.6,53.5 52.7,49.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="59.6,53.5 52.7,49.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="90.3,56.9 82.3,61.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="90.3,56.9 82.3,61.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="90.3,56.9 82.3,61.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="45.9,54.1 38.4,49.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="45.9,54.1 38.4,49.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="45.9,54.1 38.4,49.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="47.8,47.2 39.8,51.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="47.8,47.2 39.8,51.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="47.8,47.2 39.8,51.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="105.0,73.7 98.0,63.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="105.0,73.7 98.0,63.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="105.0,73.7 98.0,63.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="31.6,54.3 24.2,50.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="31.6,54.3 24.2,50.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="31.6,54.3 24.2,50.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="105.4,65.6 98.2,69.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="105.4,65.6 98.2,69.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="105.4,65.6 98.2,69.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="92.2,70.3 85.2,60.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="92.2,70.3 85.2,60.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="92.2,70.3 85.2,60.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="79.4,66.8 72.4,57.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="79.4,66.8 72.4,57.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="79.4,66.8 72.4,57.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="67.2,52.7 59.2,57.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="67.2,52.7 59.2,57.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="67.2,52.7 59.2,57.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="110.5,81.4 103.5,71.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="110.5,81.4 103.5,71.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="110.5,81.4 103.5,71.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="66.6,63.4 59.6,53.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="66.6,63.4 59.6,53.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="66.6,63.4 59.6,53.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="52.2,57.7 45.3,53.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="52.2,57.7 45.3,53.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="52.2,57.7 45.3,53.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="83.1,61.0 75.1,65.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="83.1,61.0 75.1,65.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="83.1,61.0 75.1,65.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="40.6,51.3 32.6,56.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="40.6,51.3 32.6,56.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="40.6,51.3 32.6,56.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="38.5,58.3 31.1,54.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="38.5,58.3 31.1,54.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="38.5,58.3 31.1,54.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="97.7,78.0 90.7,68.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="97.7,78.0 90.7,68.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="97.7,78.0 90.7,68.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="99.1,69.3 91.1,73.9" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="99.1,69.3 91.1,73.9" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="99.1,69.3 91.1,73.9" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="84.9,74.5 77.9,64.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="84.9,74.5 77.9,64.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="84.9,74.5 77.9,64.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="114.2,78.0 107.0,82.2" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="114.2,78.0 107.0,82.2" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="114.2,78.0 107.0,82.2" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="116.0,89.1 109.0,79.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="116.0,89.1 109.0,79.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="116.0,89.1 109.0,79.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="72.0,71.1 65.0,61.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="72.0,71.1 65.0,61.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="72.0,71.1 65.0,61.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="60.0,56.8 52.0,61.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="60.0,56.8 52.0,61.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="60.0,56.8 52.0,61.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="103.2,85.7 96.1,75.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="103.2,85.7 96.1,75.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="103.2,85.7 96.1,75.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="59.2,67.6 52.2,57.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="59.2,67.6 52.2,57.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="59.2,67.6 52.2,57.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="76.0,65.1 68.0,69.7" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="76.0,65.1 68.0,69.7" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="76.0,65.1 68.0,69.7" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="44.9,62.0 38.0,58.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="44.9,62.0 38.0,58.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="44.9,62.0 38.0,58.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="90.3,82.2 83.3,72.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="90.3,82.2 83.3,72.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="90.3,82.2 83.3,72.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="91.9,73.4 83.9,78.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="91.9,73.4 83.9,78.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="91.9,73.4 83.9,78.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="121.4,96.9 114.4,87.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="121.4,96.9 114.4,87.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="121.4,96.9 114.4,87.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="77.5,78.8 70.5,68.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="77.5,78.8 70.5,68.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="77.5,78.8 70.5,68.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="107.9,81.7 99.9,86.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="107.9,81.7 99.9,86.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="107.9,81.7 99.9,86.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="108.6,93.4 101.6,83.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="108.6,93.4 101.6,83.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="108.6,93.4 101.6,83.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="64.7,75.3 57.7,65.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="64.7,75.3 57.7,65.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="64.7,75.3 57.7,65.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="123.0,90.5 115.8,94.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="123.0,90.5 115.8,94.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="123.0,90.5 115.8,94.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="52.9,61.0 44.9,65.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="52.9,61.0 44.9,65.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="52.9,61.0 44.9,65.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="95.8,89.9 88.8,80.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="95.8,89.9 88.8,80.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="95.8,89.9 88.8,80.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="51.9,71.8 44.9,62.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="51.9,71.8 44.9,62.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="51.9,71.8 44.9,62.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="68.8,69.2 60.8,73.9" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="68.8,69.2 60.8,73.9" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="68.8,69.2 60.8,73.9" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="126.9,104.6 119.9,94.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="126.9,104.6 119.9,94.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="126.9,104.6 119.9,94.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="83.0,86.5 76.0,76.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="83.0,86.5 76.0,76.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="83.0,86.5 76.0,76.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="84.8,77.5 76.8,82.1" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="84.8,77.5 76.8,82.1" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="84.8,77.5 76.8,82.1" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="114.1,101.1 107.1,91.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="114.1,101.1 107.1,91.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="114.1,101.1 107.1,91.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="100.7,85.8 92.7,90.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="100.7,85.8 92.7,90.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="100.7,85.8 92.7,90.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="70.2,83.0 63.2,73.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="70.2,83.0 63.2,73.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="70.2,83.0 63.2,73.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="116.7,94.1 108.7,98.7" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="116.7,94.1 108.7,98.7" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="116.7,94.1 108.7,98.7" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="101.3,97.6 94.3,87.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="101.3,97.6 94.3,87.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="101.3,97.6 94.3,87.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="57.3,79.5 50.3,69.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="57.3,79.5 50.3,69.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="57.3,79.5 50.3,69.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="132.4,112.3 125.4,102.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="132.4,112.3 125.4,102.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="132.4,112.3 125.4,102.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="131.8,102.9 124.6,107.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="131.8,102.9 124.6,107.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="131.8,102.9 124.6,107.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="88.4,94.2 81.4,84.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="88.4,94.2 81.4,84.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="88.4,94.2 81.4,84.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="61.7,73.4 53.7,78.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="61.7,73.4 53.7,78.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="61.7,73.4 53.7,78.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="119.6,108.8 112.6,98.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="119.6,108.8 112.6,98.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="119.6,108.8 112.6,98.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="75.6,90.7 68.6,80.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="75.6,90.7 68.6,80.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="75.6,90.7 68.6,80.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="77.6,81.6 69.6,86.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="77.6,81.6 69.6,86.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="77.6,81.6 69.6,86.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="106.7,105.3 99.7,95.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="106.7,105.3 99.7,95.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="106.7,105.3 99.7,95.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="93.6,89.9 85.6,94.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="93.6,89.9 85.6,94.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="93.6,89.9 85.6,94.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="62.8,87.3 55.8,77.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="62.8,87.3 55.8,77.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="62.8,87.3 55.8,77.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="137.8,120.0 130.8,110.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="137.8,120.0 130.8,110.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="137.8,120.0 130.8,110.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="109.5,98.2 101.5,102.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="109.5,98.2 101.5,102.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="109.5,98.2 101.5,102.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="93.9,101.9 86.9,92.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="93.9,101.9 86.9,92.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="93.9,101.9 86.9,92.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="125.5,106.5 117.5,111.1" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="125.5,106.5 117.5,111.1" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="125.5,106.5 117.5,111.1" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="125.0,116.5 118.0,106.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="125.0,116.5 118.0,106.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="125.0,116.5 118.0,106.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="81.1,98.4 74.1,88.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="81.1,98.4 74.1,88.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="81.1,98.4 74.1,88.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="140.6,115.3 133.4,119.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="140.6,115.3 133.4,119.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="140.6,115.3 133.4,119.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="112.2,113.0 105.2,103.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="112.2,113.0 105.2,103.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="112.2,113.0 105.2,103.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="70.5,85.8 62.5,90.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="70.5,85.8 62.5,90.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="70.5,85.8 62.5,90.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="68.3,95.0 61.3,85.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="68.3,95.0 61.3,85.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="68.3,95.0 61.3,85.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="143.3,127.7 136.3,117.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="143.3,127.7 136.3,117.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="143.3,127.7 136.3,117.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="86.4,94.1 78.4,98.7" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="86.4,94.1 78.4,98.7" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="86.4,94.1 78.4,98.7" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="99.4,109.6 92.4,99.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="99.4,109.6 92.4,99.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="99.4,109.6 92.4,99.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="102.4,102.3 94.4,107.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="102.4,102.3 94.4,107.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="102.4,102.3 94.4,107.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="130.5,124.2 123.5,114.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="130.5,124.2 123.5,114.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="130.5,124.2 123.5,114.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="86.6,106.1 79.6,96.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="86.6,106.1 79.6,96.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="86.6,106.1 79.6,96.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="118.3,110.6 110.3,115.2" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="118.3,110.6 110.3,115.2" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="118.3,110.6 110.3,115.2" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="117.7,120.8 110.7,110.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="117.7,120.8 110.7,110.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="117.7,120.8 110.7,110.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="73.7,102.7 66.7,92.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="73.7,102.7 66.7,92.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="73.7,102.7 66.7,92.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="134.3,118.9 126.3,123.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="134.3,118.9 126.3,123.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="134.3,118.9 126.3,123.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="148.8,135.4 141.8,125.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="148.8,135.4 141.8,125.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="148.8,135.4 141.8,125.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="104.9,117.3 97.9,107.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="104.9,117.3 97.9,107.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="104.9,117.3 97.9,107.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="149.4,127.7 142.2,131.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="149.4,127.7 142.2,131.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="149.4,127.7 142.2,131.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="136.0,131.9 129.0,122.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="136.0,131.9 129.0,122.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="136.0,131.9 129.0,122.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="79.3,98.2 71.3,102.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="79.3,98.2 71.3,102.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="79.3,98.2 71.3,102.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="92.0,113.8 85.0,104.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="92.0,113.8 85.0,104.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="92.0,113.8 85.0,104.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="95.2,106.5 87.2,111.1" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="95.2,106.5 87.2,111.1" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="95.2,106.5 87.2,111.1" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="123.1,128.5 116.1,118.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="123.1,128.5 116.1,118.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="123.1,128.5 116.1,118.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="79.2,110.4 72.2,100.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="79.2,110.4 72.2,100.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="79.2,110.4 72.2,100.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="111.2,114.7 103.2,119.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="111.2,114.7 103.2,119.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="111.2,114.7 103.2,119.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="154.3,143.1 147.3,133.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="154.3,143.1 147.3,133.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="154.3,143.1 147.3,133.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="110.3,125.0 103.3,115.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="110.3,125.0 103.3,115.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="110.3,125.0 103.3,115.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="127.1,123.0 119.1,127.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="127.1,123.0 119.1,127.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="127.1,123.0 119.1,127.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="141.4,139.6 134.4,129.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="141.4,139.6 134.4,129.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="141.4,139.6 134.4,129.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="97.5,121.5 90.5,111.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="97.5,121.5 90.5,111.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="97.5,121.5 90.5,111.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="143.1,131.3 135.1,135.9" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="143.1,131.3 135.1,135.9" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="143.1,131.3 135.1,135.9" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="128.6,136.2 121.6,126.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="128.6,136.2 121.6,126.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="128.6,136.2 121.6,126.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="84.7,118.1 77.7,108.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="84.7,118.1 77.7,108.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="84.7,118.1 77.7,108.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="158.2,148.6 152.7,140.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="158.2,148.6 152.7,140.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="158.2,148.6 152.7,140.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="158.2,140.1 151.0,144.2" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="158.2,140.1 151.0,144.2" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="158.2,140.1 151.0,144.2" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="88.1,110.6 80.1,115.2" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="88.1,110.6 80.1,115.2" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="88.1,110.6 80.1,115.2" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="115.8,132.7 108.8,122.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="115.8,132.7 108.8,122.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="115.8,132.7 108.8,122.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="104.0,118.9 96.0,123.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="104.0,118.9 96.0,123.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="104.0,118.9 96.0,123.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="146.9,147.3 139.9,137.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="146.9,147.3 139.9,137.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="146.9,147.3 139.9,137.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="103.0,129.2 96.0,119.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="103.0,129.2 96.0,119.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="103.0,129.2 96.0,119.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="120.0,127.1 112.0,131.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="120.0,127.1 112.0,131.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="120.0,127.1 112.0,131.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="134.1,143.9 127.1,134.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="134.1,143.9 127.1,134.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="134.1,143.9 127.1,134.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="90.2,125.8 83.2,115.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="90.2,125.8 83.2,115.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="90.2,125.8 83.2,115.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="136.0,135.4 127.9,140.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="136.0,135.4 127.9,140.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="136.0,135.4 127.9,140.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="164.8,152.5 158.2,148.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="164.8,152.5 158.2,148.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="164.8,152.5 158.2,148.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="121.3,140.4 114.3,130.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="121.3,140.4 114.3,130.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="121.3,140.4 114.3,130.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="151.9,143.7 143.9,148.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="151.9,143.7 143.9,148.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="151.9,143.7 143.9,148.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="150.8,152.9 145.4,145.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="150.8,152.9 145.4,145.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="150.8,152.9 145.4,145.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="108.4,136.9 101.4,127.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="108.4,136.9 101.4,127.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="108.4,136.9 101.4,127.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="96.9,123.0 88.9,127.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="96.9,123.0 88.9,127.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="96.9,123.0 88.9,127.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="139.6,151.6 132.6,141.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="139.6,151.6 132.6,141.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="139.6,151.6 132.6,141.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="95.6,133.5 88.6,123.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="95.6,133.5 88.6,123.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="95.6,133.5 88.6,123.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="168.9,148.8 161.8,152.9" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="168.9,148.8 161.8,152.9" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="168.9,148.8 161.8,152.9" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="112.9,131.3 104.8,135.9" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="112.9,131.3 104.8,135.9" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="112.9,131.3 104.8,135.9" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="126.7,148.1 119.7,138.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="126.7,148.1 119.7,138.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="126.7,148.1 119.7,138.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="170.9,156.0 164.3,152.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="170.9,156.0 164.3,152.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="170.9,156.0 164.3,152.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="128.8,139.6 120.8,144.2" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="128.8,139.6 120.8,144.2" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="128.8,139.6 120.8,144.2" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="157.5,156.7 150.8,152.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="157.5,156.7 150.8,152.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="157.5,156.7 150.8,152.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="113.9,144.7 106.9,134.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="113.9,144.7 106.9,134.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="113.9,144.7 106.9,134.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="144.8,147.8 136.8,152.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="144.8,147.8 136.8,152.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="144.8,147.8 136.8,152.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="143.5,157.1 138.0,149.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="143.5,157.1 138.0,149.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="143.5,157.1 138.0,149.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="101.1,141.2 94.1,131.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="101.1,141.2 94.1,131.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="101.1,141.2 94.1,131.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="132.2,155.8 125.2,146.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="132.2,155.8 125.2,146.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="132.2,155.8 125.2,146.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="162.6,152.4 154.6,157.1" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="162.6,152.4 154.6,157.1" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="162.6,152.4 154.6,157.1" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="105.7,135.4 97.7,140.0" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="105.7,135.4 97.7,140.0" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="105.7,135.4 97.7,140.0" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="177.1,159.5 170.4,155.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="177.1,159.5 170.4,155.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="177.1,159.5 170.4,155.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="119.4,152.4 112.4,142.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="119.4,152.4 112.4,142.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="119.4,152.4 112.4,142.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="163.6,160.2 157.0,156.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="163.6,160.2 157.0,156.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="163.6,160.2 157.0,156.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="121.7,143.7 113.7,148.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="121.7,143.7 113.7,148.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="121.7,143.7 113.7,148.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="150.1,160.9 143.5,157.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="150.1,160.9 143.5,157.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="150.1,160.9 143.5,157.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="137.6,152.0 129.6,156.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="137.6,152.0 129.6,156.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="137.6,152.0 129.6,156.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="106.6,148.9 99.6,139.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="106.6,148.9 99.6,139.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="106.6,148.9 99.6,139.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="179.6,155.0 172.5,159.1" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="179.6,155.0 172.5,159.1" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="179.6,155.0 172.5,159.1" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="136.1,161.4 130.7,153.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="136.1,161.4 130.7,153.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="136.1,161.4 130.7,153.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="182.7,162.8 176.6,159.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="182.7,162.8 176.6,159.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="182.7,162.8 176.6,159.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="124.9,160.1 117.9,150.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="124.9,160.1 117.9,150.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="124.9,160.1 117.9,150.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="155.5,156.6 147.5,161.2" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="155.5,156.6 147.5,161.2" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="155.5,156.6 147.5,161.2" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="169.7,163.8 163.1,159.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="169.7,163.8 163.1,159.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="169.7,163.8 163.1,159.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="112.0,156.6 105.0,146.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="112.0,156.6 105.0,146.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="112.0,156.6 105.0,146.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="156.2,164.5 149.6,160.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="156.2,164.5 149.6,160.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="156.2,164.5 149.6,160.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="114.5,147.8 106.5,152.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="114.5,147.8 106.5,152.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="114.5,147.8 106.5,152.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="182.7,153.9 182.7,162.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="182.7,153.9 182.7,162.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="182.7,153.9 182.7,162.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="142.8,165.2 136.1,161.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="142.8,165.2 136.1,161.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="142.8,165.2 136.1,161.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="173.3,158.6 165.3,163.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="173.3,158.6 165.3,163.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="173.3,158.6 165.3,163.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="130.5,156.1 122.5,160.7" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="130.5,156.1 122.5,160.7" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="130.5,156.1 122.5,160.7" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="128.8,165.6 123.3,157.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="128.8,165.6 123.3,157.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="128.8,165.6 123.3,157.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="175.3,167.0 169.2,163.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="175.3,167.0 169.2,163.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="175.3,167.0 169.2,163.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="148.3,160.7 140.3,165.3" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="148.3,160.7 140.3,165.3" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="148.3,160.7 140.3,165.3" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="117.5,164.3 110.5,154.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="117.5,164.3 110.5,154.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="117.5,164.3 110.5,154.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="162.4,168.0 155.7,164.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="162.4,168.0 155.7,164.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="162.4,168.0 155.7,164.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="148.9,168.7 142.3,164.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="148.9,168.7 142.3,164.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="148.9,168.7 142.3,164.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="175.3,158.2 175.3,167.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="175.3,158.2 175.3,167.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="175.3,158.2 175.3,167.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="135.4,169.4 128.8,165.6" stroke="#334155" stroke-width="4.8"/>
+<polyline points="135.4,169.4 128.8,165.6" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="135.4,169.4 128.8,165.6" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="166.2,162.8 158.2,167.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="166.2,162.8 158.2,167.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="166.2,162.8 158.2,167.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="123.3,160.2 115.3,164.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="123.3,160.2 115.3,164.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="123.3,160.2 115.3,164.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="121.4,169.9 116.0,162.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="121.4,169.9 116.0,162.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="121.4,169.9 116.0,162.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="168.0,171.3 161.9,167.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="168.0,171.3 161.9,167.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="168.0,171.3 161.9,167.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="141.2,164.8 133.2,169.4" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="141.2,164.8 133.2,169.4" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="141.2,164.8 133.2,169.4" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="155.0,172.3 148.4,168.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="155.0,172.3 148.4,168.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="155.0,172.3 148.4,168.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="141.5,173.0 134.9,169.1" stroke="#334155" stroke-width="4.8"/>
+<polyline points="141.5,173.0 134.9,169.1" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="141.5,173.0 134.9,169.1" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="168.0,162.4 168.0,171.3" stroke="#334155" stroke-width="4.8"/>
+<polyline points="168.0,162.4 168.0,171.3" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="168.0,162.4 168.0,171.3" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="159.1,166.9 151.0,171.5" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="159.1,166.9 151.0,171.5" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="159.1,166.9 151.0,171.5" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="128.1,173.7 121.4,169.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="128.1,173.7 121.4,169.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="128.1,173.7 121.4,169.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="160.6,175.5 154.5,172.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="160.6,175.5 154.5,172.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="160.6,175.5 154.5,172.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="134.0,168.9 126.0,173.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="134.0,168.9 126.0,173.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="134.0,168.9 126.0,173.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="147.7,176.5 141.0,172.7" stroke="#334155" stroke-width="4.8"/>
+<polyline points="147.7,176.5 141.0,172.7" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="147.7,176.5 141.0,172.7" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="134.2,177.2 127.6,173.4" stroke="#334155" stroke-width="4.8"/>
+<polyline points="134.2,177.2 127.6,173.4" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="134.2,177.2 127.6,173.4" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="160.6,166.7 160.6,175.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="160.6,166.7 160.6,175.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="160.6,166.7 160.6,175.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="151.9,171.0 143.9,175.6" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="151.9,171.0 143.9,175.6" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="151.9,171.0 143.9,175.6" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="153.3,179.8 147.2,176.2" stroke="#334155" stroke-width="4.8"/>
+<polyline points="153.3,179.8 147.2,176.2" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="153.3,179.8 147.2,176.2" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="140.3,180.7 133.7,176.9" stroke="#334155" stroke-width="4.8"/>
+<polyline points="140.3,180.7 133.7,176.9" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="140.3,180.7 133.7,176.9" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="153.3,170.9 153.3,179.8" stroke="#334155" stroke-width="4.8"/>
+<polyline points="153.3,170.9 153.3,179.8" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="153.3,170.9 153.3,179.8" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="144.8,175.1 136.8,179.8" stroke="#7c2d12" stroke-width="4.0"/>
+<polyline points="144.8,175.1 136.8,179.8" stroke="#c2410c" stroke-width="2.6"/>
+<polyline points="144.8,175.1 136.8,179.8" stroke="#fdba74" stroke-width="0.8" opacity=".8"/>
+<polyline points="145.9,184.0 139.8,180.5" stroke="#334155" stroke-width="4.8"/>
+<polyline points="145.9,184.0 139.8,180.5" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="145.9,184.0 139.8,180.5" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+<polyline points="145.9,175.2 145.9,184.0" stroke="#334155" stroke-width="4.8"/>
+<polyline points="145.9,175.2 145.9,184.0" stroke="#94a3b8" stroke-width="3.4"/>
+<polyline points="145.9,175.2 145.9,184.0" stroke="#e2e8f0" stroke-width="1.0" opacity=".8"/>
+</svg>

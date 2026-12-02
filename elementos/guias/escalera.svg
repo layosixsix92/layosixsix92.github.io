@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">
+<polygon points="227.5,140.5 191.2,161.5 191.2,151.7 227.5,130.7" fill="#94a3b8" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="215.4,123.8 227.5,130.7 191.2,151.7 179.1,144.7" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="215.4,123.8 179.1,144.7 179.1,134.9 215.4,114.0" fill="#94a3b8" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="203.3,107.0 215.4,114.0 179.1,134.9 167.0,127.9" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="203.3,107.0 167.0,127.9 167.0,118.2 203.3,97.2" fill="#94a3b8" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="191.2,90.2 203.3,97.2 167.0,118.2 154.9,111.2" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="191.2,90.2 154.9,111.2 154.9,101.4 191.2,80.4" fill="#94a3b8" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="179.1,73.5 191.2,80.4 154.9,101.4 142.8,94.4" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="179.1,73.5 142.8,94.4 142.8,84.6 179.1,63.7" fill="#94a3b8" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="167.0,56.7 179.1,63.7 142.8,84.6 130.7,77.6" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="142.8,42.7 167.0,56.7 130.7,77.6 106.5,63.7" fill="#e2e8f0" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="191.2,161.5 191.2,151.7 179.1,144.7 179.1,134.9 167.0,127.9 167.0,118.2 154.9,111.2 154.9,101.4 142.8,94.4 142.8,84.6 130.7,77.6 106.5,63.7 106.5,71.4 128.6,84.1 179.6,154.8" fill="#cbd5e1" stroke="#475569" stroke-width="1.2" stroke-linejoin="round"/>
+<polyline points="179.1,154.5 168.2,160.8" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="191.2,161.5 180.3,167.8" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="168.2,160.8 180.3,167.8" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="168.2" cy="160.8" r="2.2" fill="#2563eb"/>
+<circle cx="180.3" cy="167.8" r="2.2" fill="#2563eb"/>
+<text x="168.2" y="180.3" text-anchor="end" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Paso</text>
+<polyline points="227.5,140.5 239.6,140.5" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="227.5,130.7 239.6,130.7" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="239.6,140.5 239.6,130.7" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="239.6" cy="140.5" r="2.2" fill="#2563eb"/>
+<circle cx="239.6" cy="130.7" r="2.2" fill="#2563eb"/>
+<text x="247.6" y="139.6" text-anchor="start" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Contrapaso</text>
+<polyline points="227.5,140.5 242.0,148.9" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="191.2,161.5 205.7,169.9" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="242.0,148.9 205.7,169.9" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="242.0" cy="148.9" r="2.2" fill="#2563eb"/>
+<circle cx="205.7" cy="169.9" r="2.2" fill="#2563eb"/>
+<text x="231.8" y="173.4" text-anchor="start" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Ancho</text>
+<polyline points="142.8,42.7 142.8,30.1" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="167.0,56.7 167.0,44.1" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="142.8,30.1 167.0,44.1" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="142.8" cy="30.1" r="2.2" fill="#2563eb"/>
+<circle cx="167.0" cy="44.1" r="2.2" fill="#2563eb"/>
+<text x="154.9" y="30.1" text-anchor="middle" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Descanso</text>
+<polyline points="106.5,71.4 98.0,66.5" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="106.5,63.7 98.0,58.8" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="98.0,66.5 98.0,58.8" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="98.0" cy="66.5" r="2.2" fill="#2563eb"/>
+<circle cx="98.0" cy="58.8" r="2.2" fill="#2563eb"/>
+<text x="90.0" y="66.6" text-anchor="end" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Garganta</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">
+<polyline points="60.0,114.0 60.0,80.0 280.0,80.0 280.0,114.0" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60.0,72.0 60.0,56.0" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="280.0,72.0 280.0,56.0" fill="none" stroke="#94a3b8" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60.0,60.0 280.0,60.0" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="60.0" cy="60.0" r="2.2" fill="#2563eb"/>
+<circle cx="280.0" cy="60.0" r="2.2" fill="#2563eb"/>
+<text x="170.0" y="53.0" text-anchor="middle" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Longitud recta por varilla</text>
+<polyline points="76.0,83.0 76.0,114.0" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="76.0" cy="83.0" r="2.2" fill="#2563eb"/>
+<circle cx="76.0" cy="114.0" r="2.2" fill="#2563eb"/>
+<text x="84.0" y="104.5" text-anchor="start" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Gancho por extremo</text>
+<text x="170.0" y="148.0" text-anchor="middle" fill="#1e3a8a" stroke="#f8fafc" stroke-width="3" paint-order="stroke">Varilla con ganchos</text>
+</svg>

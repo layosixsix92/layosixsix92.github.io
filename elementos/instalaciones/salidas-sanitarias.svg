@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="brillo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sombraIzq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient>
+<linearGradient id="sombraDer" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".20"/></linearGradient>
+<radialGradient id="suelo"><stop offset="0" stop-color="#0f172a" stop-opacity=".22"/><stop offset="1" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="100" cy="160.0" rx="84" ry="13" fill="url(#suelo)"/>
+<polygon points="19.3,113.7 120.2,172.0 120.2,167.3 19.3,109.1" fill="#d6d3d1" stroke="#3f3f46" stroke-width="0.7"/>
+<polygon points="19.3,113.7 120.2,172.0 120.2,167.3 19.3,109.1" fill="url(#sombraIzq)"/>
+<polygon points="180.7,137.0 120.2,172.0 120.2,167.3 180.7,132.4" fill="#a8a29e" stroke="#3f3f46" stroke-width="0.7"/>
+<polygon points="180.7,137.0 120.2,172.0 120.2,167.3 180.7,132.4" fill="url(#sombraDer)"/>
+<polygon points="79.8,74.1 180.7,132.4 120.2,167.3 19.3,109.1" fill="#e7e5e4" stroke="#3f3f46" stroke-width="0.7"/>
+<polygon points="79.8,74.1 180.7,132.4 120.2,167.3 19.3,109.1" fill="url(#brillo)"/>
+<polygon points="73.1,85.8 160.5,136.3 160.5,66.4 73.1,15.9" fill="#e2e8f0" stroke="#3f3f46" stroke-width="0.7"/>
+<polygon points="73.1,85.8 160.5,136.3 160.5,66.4 73.1,15.9" fill="url(#sombraIzq)"/>
+<polygon points="167.3,132.4 160.5,136.3 160.5,66.4 167.3,62.5" fill="#cbd5e1" stroke="#3f3f46" stroke-width="0.7"/>
+<polygon points="167.3,132.4 160.5,136.3 160.5,66.4 167.3,62.5" fill="url(#sombraDer)"/>
+<polygon points="79.8,12.0 167.3,62.5 160.5,66.4 73.1,15.9" fill="#f1f5f9" stroke="#3f3f46" stroke-width="0.7"/>
+<polygon points="79.8,12.0 167.3,62.5 160.5,66.4 73.1,15.9" fill="url(#brillo)"/>
+<line x1="93.3" y1="97.4" x2="93.3" y2="62.5" stroke="#0f172a" stroke-width="4.4"/>
+<line x1="93.3" y1="97.4" x2="93.3" y2="62.5" stroke="#2563eb" stroke-width="3.2"/>
+<line x1="93.3" y1="62.5" x2="87.9" y2="65.6" stroke="#0f172a" stroke-width="4.4"/>
+<line x1="93.3" y1="62.5" x2="87.9" y2="65.6" stroke="#2563eb" stroke-width="3.2"/>
+<circle cx="87.2" cy="66.0" r="2.60" fill="#2563eb"/>
+<line x1="106.7" y1="105.2" x2="106.7" y2="70.3" stroke="#0f172a" stroke-width="4.4"/>
+<line x1="106.7" y1="105.2" x2="106.7" y2="70.3" stroke="#dc2626" stroke-width="3.2"/>
+<line x1="106.7" y1="70.3" x2="101.3" y2="73.4" stroke="#0f172a" stroke-width="4.4"/>
+<line x1="106.7" y1="70.3" x2="101.3" y2="73.4" stroke="#dc2626" stroke-width="3.2"/>
+<circle cx="100.7" cy="73.7" r="2.60" fill="#dc2626"/>
+<line x1="137.0" y1="122.7" x2="137.0" y2="87.7" stroke="#0f172a" stroke-width="4.4"/>
+<line x1="137.0" y1="122.7" x2="137.0" y2="87.7" stroke="#2563eb" stroke-width="3.2"/>
+<line x1="137.0" y1="87.7" x2="131.6" y2="90.8" stroke="#0f172a" stroke-width="4.4"/>
+<line x1="137.0" y1="87.7" x2="131.6" y2="90.8" stroke="#2563eb" stroke-width="3.2"/>
+<circle cx="130.9" cy="91.2" r="2.60" fill="#2563eb"/>
+<line x1="59.6" y1="124.6" x2="79.8" y2="113.0" stroke="#0f172a" stroke-width="7.2"/>
+<line x1="59.6" y1="124.6" x2="79.8" y2="113.0" stroke="#15803d" stroke-width="6"/>
+<line x1="79.8" y1="113.0" x2="79.8" y2="105.2" stroke="#0f172a" stroke-width="7.2"/>
+<line x1="79.8" y1="113.0" x2="79.8" y2="105.2" stroke="#15803d" stroke-width="6"/>
+<line x1="100.0" y1="147.9" x2="116.8" y2="138.2" stroke="#0f172a" stroke-width="6.2"/>
+<line x1="100.0" y1="147.9" x2="116.8" y2="138.2" stroke="#15803d" stroke-width="5"/>
+<line x1="116.8" y1="138.2" x2="116.8" y2="132.0" stroke="#0f172a" stroke-width="6.2"/>
+<line x1="116.8" y1="138.2" x2="116.8" y2="132.0" stroke="#15803d" stroke-width="5"/>
+</svg>
